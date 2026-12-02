@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-25T10:38:35+00:00",
+ "updated_at": "2026-12-02T23:29:35+00:00",
  "items": [
   {
    "id": "MFD-W-20260714-ARI",
@@ -810,6 +810,16 @@
    "zodiac": "ALL",
    "period_start": "2026-11-23",
    "period_end": "2026-11-29"
+  },
+  {
+   "id": "TANG-W-20261130-ALL",
+   "path": "2026-11/TANG-W-20261130-ALL.json",
+   "month": "2026-11",
+   "author": "tang",
+   "cycle": "weekly",
+   "zodiac": "ALL",
+   "period_start": "2026-11-30",
+   "period_end": "2026-12-06"
   }
  ],
  "pending_transcripts": []
