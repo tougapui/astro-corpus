@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T13:51:58+00:00",
+ "updated_at": "2026-12-16T12:57:04+00:00",
  "items": [
   {
    "id": "MFD-W-20260714-ARI",
@@ -950,6 +950,136 @@
    "zodiac": "ALL",
    "period_start": "2026-12-07",
    "period_end": "2026-12-13"
+  },
+  {
+   "id": "MFD-W-20261215-ARI",
+   "path": "2026-12/MFD-W-20261215-ARI.json",
+   "month": "2026-12",
+   "author": "mafalda",
+   "cycle": "weekly",
+   "zodiac": "ARI",
+   "period_start": "2026-12-16",
+   "period_end": "2026-12-22"
+  },
+  {
+   "id": "MFD-W-20261215-TAU",
+   "path": "2026-12/MFD-W-20261215-TAU.json",
+   "month": "2026-12",
+   "author": "mafalda",
+   "cycle": "weekly",
+   "zodiac": "TAU",
+   "period_start": "2026-12-16",
+   "period_end": "2026-12-22"
+  },
+  {
+   "id": "MFD-W-20261215-GEM",
+   "path": "2026-12/MFD-W-20261215-GEM.json",
+   "month": "2026-12",
+   "author": "mafalda",
+   "cycle": "weekly",
+   "zodiac": "GEM",
+   "period_start": "2026-12-16",
+   "period_end": "2026-12-22"
+  },
+  {
+   "id": "MFD-W-20261215-CAN",
+   "path": "2026-12/MFD-W-20261215-CAN.json",
+   "month": "2026-12",
+   "author": "mafalda",
+   "cycle": "weekly",
+   "zodiac": "CAN",
+   "period_start": "2026-12-16",
+   "period_end": "2026-12-22"
+  },
+  {
+   "id": "MFD-W-20261215-LEO",
+   "path": "2026-12/MFD-W-20261215-LEO.json",
+   "month": "2026-12",
+   "author": "mafalda",
+   "cycle": "weekly",
+   "zodiac": "LEO",
+   "period_start": "2026-12-16",
+   "period_end": "2026-12-22"
+  },
+  {
+   "id": "MFD-W-20261215-VIR",
+   "path": "2026-12/MFD-W-20261215-VIR.json",
+   "month": "2026-12",
+   "author": "mafalda",
+   "cycle": "weekly",
+   "zodiac": "VIR",
+   "period_start": "2026-12-16",
+   "period_end": "2026-12-22"
+  },
+  {
+   "id": "MFD-W-20261215-LIB",
+   "path": "2026-12/MFD-W-20261215-LIB.json",
+   "month": "2026-12",
+   "author": "mafalda",
+   "cycle": "weekly",
+   "zodiac": "LIB",
+   "period_start": "2026-12-16",
+   "period_end": "2026-12-22"
+  },
+  {
+   "id": "MFD-W-20261215-SCO",
+   "path": "2026-12/MFD-W-20261215-SCO.json",
+   "month": "2026-12",
+   "author": "mafalda",
+   "cycle": "weekly",
+   "zodiac": "SCO",
+   "period_start": "2026-12-16",
+   "period_end": "2026-12-22"
+  },
+  {
+   "id": "MFD-W-20261215-SAG",
+   "path": "2026-12/MFD-W-20261215-SAG.json",
+   "month": "2026-12",
+   "author": "mafalda",
+   "cycle": "weekly",
+   "zodiac": "SAG",
+   "period_start": "2026-12-16",
+   "period_end": "2026-12-22"
+  },
+  {
+   "id": "MFD-W-20261215-CAP",
+   "path": "2026-12/MFD-W-20261215-CAP.json",
+   "month": "2026-12",
+   "author": "mafalda",
+   "cycle": "weekly",
+   "zodiac": "CAP",
+   "period_start": "2026-12-16",
+   "period_end": "2026-12-22"
+  },
+  {
+   "id": "MFD-W-20261215-AQU",
+   "path": "2026-12/MFD-W-20261215-AQU.json",
+   "month": "2026-12",
+   "author": "mafalda",
+   "cycle": "weekly",
+   "zodiac": "AQU",
+   "period_start": "2026-12-16",
+   "period_end": "2026-12-22"
+  },
+  {
+   "id": "MFD-W-20261215-PIS",
+   "path": "2026-12/MFD-W-20261215-PIS.json",
+   "month": "2026-12",
+   "author": "mafalda",
+   "cycle": "weekly",
+   "zodiac": "PIS",
+   "period_start": "2026-12-16",
+   "period_end": "2026-12-22"
+  },
+  {
+   "id": "TANG-W-20261214-ALL",
+   "path": "2026-12/TANG-W-20261214-ALL.json",
+   "month": "2026-12",
+   "author": "tang",
+   "cycle": "weekly",
+   "zodiac": "ALL",
+   "period_start": "2026-12-14",
+   "period_end": "2026-12-20"
   }
  ],
  "pending_transcripts": []
